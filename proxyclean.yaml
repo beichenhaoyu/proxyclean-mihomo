@@ -1,13 +1,19 @@
 proxies:
-  - {name: s5-114.55.168.172, type: socks5, server: 114.55.168.172, port: 1080}
-  - {name: s5-177.247.9.82, type: socks5, server: 177.247.9.82, port: 1080}
-  - {name: s5-175.29.184.187, type: socks5, server: 175.29.184.187, port: 1080}
-  - {name: s5-69.87.200.101, type: socks5, server: 69.87.200.101, port: 20109}
-  - {name: s5-47.103.30.64, type: socks5, server: 47.103.30.64, port: 1080}
-  - {name: s5-171.235.41.148, type: socks5, server: 171.235.41.148, port: 5000}
-  - {name: s5-104.222.245.104, type: socks5, server: 104.222.245.104, port: 20081}
-  - {name: s5-91.107.179.68, type: socks5, server: 91.107.179.68, port: 10809}
+  - {name: s5-93.118.160.1, type: socks5, server: 93.118.160.1, port: 1080}
+  - {name: s5-39.106.170.168, type: socks5, server: 39.106.170.168, port: 1080}
+  - {name: s5-148.230.146.98, type: socks5, server: 148.230.146.98, port: 1080}
+  - {name: s5-111.118.152.207, type: socks5, server: 111.118.152.207, port: 1080}
+  - {name: s5-212.58.131.208, type: socks5, server: 212.58.131.208, port: 1080}
+  - {name: s5-182.122.199.124, type: socks5, server: 182.122.199.124, port: 7777}
+  - {name: s5-144.168.125.131, type: socks5, server: 144.168.125.131, port: 20090}
+  - {name: s5-187.124.157.101, type: socks5, server: 187.124.157.101, port: 1080}
+  - {name: s5-61.142.113.42, type: socks5, server: 61.142.113.42, port: 6666}
   - {name: s5-118.145.156.224, type: socks5, server: 118.145.156.224, port: 7890}
   - {name: s5-36.103.198.235, type: socks5, server: 36.103.198.235, port: 7890}
   - {name: s5-115.190.125.129, type: socks5, server: 115.190.125.129, port: 7890}
+  - {name: s5-39.106.165.196, type: socks5, server: 39.106.165.196, port: 1080}
+  - {name: s5-114.55.168.172, type: socks5, server: 114.55.168.172, port: 1080}
+  - {name: s5-167.234.222.179, type: socks5, server: 167.234.222.179, port: 1080}
+  - {name: s5-47.103.30.64, type: socks5, server: 47.103.30.64, port: 1080}
   - {name: s5-85.185.48.55, type: socks5, server: 85.185.48.55, port: 1080}
+  - {name: s5-95.158.59.25, type: socks5, server: 95.158.59.25, port: 1080}
